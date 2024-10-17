@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <titl>drapeaux</title>
+</head>
+<body>
+     <title>PROJET</title>
+    <h1>creez votre drapeuax</h1>
+    <form action="{{ url_for('traitement') }}" method="get">
+        vous etes : <input type="radio" name="sex" value="une femme"/>une femme
+    <input type="radio" name="sex" value ="un homme"/>un homme <br/>
+        Nom : <input type="text" name= "nom" required="required"/> <br />
+        Prenom : <input type="text" name= "prenom" /><br/>
+        Date de naissance : <input type="date" name="naissance" placeholder ="jj/mm/aaaa"/> <br/>
+        Pays d'origine : <input type="text" name="pays d'origine" list="pays d'origine"/>
+        <datalist id="pays dorigine">
+            <option value="Allemagne"></option>
+            <option value="Belgique"></option>
+            <option value="Chine"></option>
+            <option value="France"></option>
+            <option value="Maroc"></option>
+            <option value="Tunisie"></option>
+        </datalist><br/>
+        </fieldset>
+        <fieldset>
+    <legend>vos preferences</legend>
+        Choisissez votre fruit prefere :
+        <select name="fruits prefere" size="1">
+            <option value="1">pomme</option>
+            <option value="2">poire</option>
+            <option value="3">fraise</option>
+            <option value="4">ananas</option>
+        </select><br/>
+        Vous aimez les plats(plusieurs choix possible):
+        <select name="origine des plats" id="origine des plats" size="4" multiple="multiple">
+            <option value="1">francais</option>
+            <option value="2">italiens</option>
+            <option value="3">grecs</option>
+            <option value="4">mediterraneens</option>
+            <option value="5">nordiques</option>
+            <option value="6">asiatiques</option>
+            <option value="7">americains</option>
+            <option value="8">mexicains</option>
+        </select>
+        </fieldset><br/>
+        <fieldset>
+        <legend>votre experience</legend>
+        vous cuisinez pour : <input type="checkbox" name="vous" value="vous"/>vous
+        <input type="checkbox" name="amis" value="amis"/>vos amis
+        <input type="checkbox" name="famille" value="famille"/>votre famille
+        <input type="checkbox" name="clients" value="clients"/> des clients (cest votre metier) <br/>
+        combien de fois avez vous cuisine hier (1,2 ou 3) : <input type="number" name="nombre"/><br/>
+        votre niveau : <i>debutant</i><input type="range" name="niveau" min="0" max="10"/><i>expert</i><br/>
+        votre devise , en cuisine:
+        <textarea name="message" cols="75" rows="2"></textarea><br/>
+        </fieldset>
+    <input type="submit" value="valider"/>
+    </form>
+
+</body>
+</html>

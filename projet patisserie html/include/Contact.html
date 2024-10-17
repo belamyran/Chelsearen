@@ -1,0 +1,109 @@
+
+    <h2>CONTACT</h2>
+
+    <p>YLOLYS
+        2 avenue d'Atlanta 
+        31200 Toulouse
+        06 34 56 02 25</p>
+
+    <p>Le délai de réalisation d'un gâteau s’étend de 1 à 3 
+        semaines selon la période de l’année.
+ 
+        Livraison 1h autour de Toulouse.
+        </p>
+
+    <h2>Vous souhaitez plus de renseignements ?
+        Obtenir un tarif pour votre gâteau ?
+        </h2>
+
+    <p>Pour nous contacter, merci de bien vouloir remplir le 
+        formulaire suivant.
+        Notre équipe s'engage à vous répondre dans les plus brefs
+         délais.
+         
+        Si vous ne recevez pas de réponse dans votre boîte de
+         réception dans un délai de 48 heures, n'hésitez pas à 
+         vérifier vos courriers indésirables (spams).
+        </p>
+
+    <form>
+        <fieldset>
+            <legend>Apropos de vous</legend>
+            civilité : <input type="radio" name="sex" value="une femme"/>une femme 
+            <input type="radio" name="sex" value ="un homme"/>un homme 
+    
+        Prénom&nbsp;<sup>*</sup>: 
+        <input type="Prénom" 
+        placeholder="Saissisez votre Prénom ">
+        <datalist id="Prénom">
+            <option value="Anne"></option>
+            <option value="Martin"></option>
+            <option value="Bertine"></option>
+            <option value="Zoe"></option>
+            <option value="clementine"></option>
+            <option value="Jordan"></option>
+            <option value="Mattis"></option>
+        </datalist> <br />
+    
+        Nom&nbsp;<sup>*</sup>: <input type="Nom" 
+        placeholder="Saissisez votre Nom"
+        required="required"> <br />
+    
+        Téléphone&nbsp;<sup>*</sup>: <input type="Téléphone"><br />
+    
+        Email&nbsp;<sup>*</sup>: <input type="Email" required="required"><br />
+    
+        </FIeldset>
+
+        <FIeldset>
+            <legend>Apropos du Gateau</legend>
+        Date de l’événement&nbsp;<sup>*</sup> 
+        <input type="date">
+
+        Nombres de parts : 
+        <input type="number" min="10">
+
+        Ville de Livraison (Si vous souhaitez vous faire livrer): 
+        <select name="ville" id="ville" size="4" multiple="multiple">
+            <option value="1">lyon</option>
+            <option value="2">paris</option>
+            <option value="3">toulouse</option>
+            <option value="4">ile de paris</option>
+            <option value="5">nancy</option>
+            <option value="6">metz</option>
+            <option value="7">thionville</option>
+            <option value="8">bordeaux</option>
+        </select> <br>
+
+        Code postal&nbsp;<sup>*</sup>: <input type="number"><br />
+   
+        
+        Votre Demande&nbsp;<sup>*</sup>: <br> 
+        <textarea name="demande" 
+        cols="75" rows="10"></textarea>
+        ><br />
+        </div>
+    </fieldset>
+    <fieldset>
+        <legend>Votre Gateau</legend>
+        1- Quel est le type de votre Evenement ?
+        <input type="checkbox" name="Anniversaire" value="1">Anniversaire
+        <input type="checkbox" name="Mariage" value="2">Mariage
+        <input type="autre" name="autre" placeholder="Autre"> </br>
+        2- Quel est la forme souhaitee ?
+        <input type="checkbox" name="carre" value="1">Carre
+        <input type="checkbox" name="rond" value="2">Rond
+        <input type="autre" name="autre" placeholder="Autre">  </br>
+        3-Quel est le nombre detages souhaitee ?
+        <input type="checkbox" name="1" value="1">1
+        <input type="checkbox" name="2" value="2">2
+        <input type="autre" name="autre" placeholder="Nombre exacte">  </br>
+        4- Quel est le parfum souhaitee?
+        <input type="checkbox" name="Vanille" value="1">Vanille
+        <input type="checkbox" name="Chocola" value="2">Chocolat
+        <input type="autre" name="autre" placeholder="Autre">  <br>
+        veuillez complet
+
+    </fieldset>
+    <input type="submit" value="ENVOYER" id="submit">
+    </form>

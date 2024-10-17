@@ -1,0 +1,83 @@
+
+<h2>Vous et la cuisine</h2>
+
+<form method="post" action="mailto:nauer@loria.fr" >
+<fieldset>
+    <legend>Informations personnelles</legend>
+	Vous êtes :  
+	<input type="radio" name="sexe" value="f"/> une femme 	
+	<input type="radio" name="sexe" value="h"/> un homme
+	<br />
+    Nom :    
+	<input type="text" name="nom" required="required" /><br />   
+    Prénom : 
+	<input type="text" name="prenom" /><br /> 	
+    Date de naissance : 
+	<input type="text" name="naissance" /> (jj/mm/aaaa)<br /> 	
+	Pays d'origine :
+    <input name="pays" list="pays" />
+	<datalist id="pays">
+		<option value="Allemagne"></option>
+		<option value="Belgique"></option>
+		<option value="Chine"></option>
+		<option value="France"></option>
+		<option value="Maroc"></option>
+		<option value="Tunisie"></option>
+	</datalist> 	
+	
+</fieldset>
+
+
+<fieldset>
+    <legend>Vos préférences</legend>
+    Choisissez votre fruit préféré : 
+
+	<select name="fruit" size="1">
+			<option>&nbsp;</option>
+			<option>Pomme</option>
+			<option>Poire</option>
+			<option>Fraise</option>
+			<option>Ananas</option>
+	</select>
+    <br />
+	
+	Vous aimez les plats (plusieurs choix possibles) : 
+	<select name="aime_plats" multiple="multiple" size="3">
+		<option value="français">français</option>
+		<option value="italiens">italiens</option>
+		<option value="grecs">grecs</option>
+		<option value="méditerranéens">méditerranéens</option>
+		<option value="nordiques">nordiques</option>
+		<option value="asiatiques">asiatiques</option>
+		<option value="américains">américains</option>
+		<option value="mexicains">mexicains</option>
+	</select>
+	
+</fieldset>
+
+<fieldset>
+    <legend>Votre expérience</legend>
+    Vous cuisinez pour :
+	<input type="checkbox" name="cuisine_pour[]" value="vous"/> vous   
+    <input type="checkbox" name="cuisine_pour[]" value="amis"/> vos amis   
+    <input type="checkbox" name="cuisine_pour[]" value="famille"/> votre famille   
+    <input type="checkbox" name="cuisine_pour[]" value="clients"/> des clients (c'est votre métier)<br />   
+
+	Combien de fois avez vous cuisiné hier (1, 2 ou 3) : 
+	<input type="number" name="nombre_fois_hier" min="1" max="3" />
+	
+	<br />
+	Votre niveau : 
+	<em>débutant</em>
+	<input type="range" name="niveau" min="1" max="10" />
+	<em>expert</em> 
+	
+	<br />   
+	Votre devise, en cuisine : <br />   
+	<textarea name="devise" cols="75" rows="2"></textarea>
+</fieldset>
+	 
+	<br />
+<input type="submit" value="Valider" />
+         
+</form>

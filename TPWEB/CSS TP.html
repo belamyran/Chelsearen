@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style> body {font-family: Arial,Helvetica, sans-serif ; font-size: 1em 
+        }
+
+        table { width: 600px;
+        }
+
+        td :nth-child(2) { background-color: gray;
+        }
+
+        table,tr, td, th {border: black solid 1px; 
+            border-spacing: 4px;
+            width: 600px;
+        }
+
+        td :nth-child(2) { background-color: gray;
+        }
+
+        
+        
+
+        h2 {text-decoration: underline ; font-size: 1,5em ;
+            before:content(ChromeIcon);
+        }
+
+        h2:before {content: url(ChromeIcon.png);
+            
+        }
+
+        li {list-style-type: lower-greek;
+        }
+
+        td [rowspan] {text-align: left; font-weight: bold; 
+            
+        }
+        </style>
+        
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+</head>
+<body>
+   <h1 style="
+   text-align:center;
+   border: 1px solid black;
+   background-color: yellow;
+   height: 100px;
+   width: 400px;
+   font: bold 2em; "> Styles : bordures, listes, tableaux et paragraphes</h1>
+   <nav><h2>les lettres grecqques</h2>
+    <ol> 
+        <li>alpha</li>
+        <li>beta</li>
+        <li>gamma</li>
+        <li>delta</li>
+    </ol>
+    </nav>
+    <h2 style="list-style-image: url(ChromeIcon.png)">un tableau</h2>
+    <table>
+        <thead>
+            <tr>
+                <td colspan="3" style="text-align: center; font-weight: bold;">informations sur la ville de Metz</td>
+            </tr>
+        </thead>
+        <tr>
+            <td rowspan="3">Localisation</td>
+            <td  style="background-color: gray;">pays</td>
+            <td>france</td>
+        </tr>
+        <tr> 
+            <td  style="background-color: gray;">region</td>
+            <td>lorraine</td>
+        </tr>
+        <tr>
+            <td style="background-color: gray;">departement</td>
+            <td>moselle</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Donnees chiffres</td>
+            <td style="background-color: gray;">superficie</td>
+            <td>4194 ha = 41,94km <sup><small>2</small></td>
+        </tr>
+        <tr>
+            <td  style="background-color: gray;">population</td>
+            <td>124 300 hab</td>
+        </tr>
+    </table>
+
+    <h2>un paragraphe</h2>
+    <p style="border: blue 4px double,;
+        width: 600px;"> lorem ipsum dolor sit amet 
+        consecteur adipiscing elit. suspendisse
+        s’inscrit parfaitement dans la logique 
+        de mon projet professionnel, qui est d’exercer
+         le métier d’architecte logiciel, votre formation 
+         me permettra de renforcer mes connaissances, et 
+         surtout de découvrir l’architecture logiciel à travers
+          les modules « Architectures orientées services », 
+          « Systèmes distribués », « Systèmes d’information avancés » 
+          et le « Big Data » qui sont indispensables 
+        pour la réussite de mon projet professionnel.</p>
+</body>
+</html>

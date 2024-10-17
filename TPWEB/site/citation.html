@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <style>
+    body {
+        background-color: white;
+        font-family: Arial, sans-serif;
+    }
+    
+    a:link, a:visited {color: green; text-decoration:none;}
+    a:hover {color: white; background: #555 100%;}
+    nav li:hover {background-color: #555;}
+    nav ul li a {
+        display: block;
+        padding: 0 10px;
+    }
+    
+    header, nav, main, footer { border: black thin solid;}
+    header { border-bottom: 0;}
+    footer {border-top: 0;}
+    nav    {border-right: 0;}
+    
+    main { background-color: #aaa;text-align:left;}
+    nav { background-color: #eee;}
+    
+    ul {list-style-type:none;}
+    nav ul {padding-left: 0px;}
+    
+    div {height:justify;}
+    header { grid-area: header; }
+    nav    { grid-area: nav;    }
+    main   { grid-area: main;   }
+    footer { grid-area: footer; height:20px;}
+    
+    .grid-container {
+        display: grid; 
+        grid-template-columns: 200px auto;
+        grid-template-areas:	'header header'
+							    'nav main'
+							    'footer footer';
+
+    } 
+    
+
+    
+           
+
+
+    </style>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="grid-container">
+<header>
+    <img src="LogoUL.jpg" alt="universite de lorraine">
+    <h1>Un peu de mise en forme</h1> 
+</header>
+
+<nav >
+    <ul >
+    <li><a href="#citation"><u>Citation</u></a></li>
+    <li><a href="#texte"><u>Texte particulier</u></a></li>
+    <li><a href="#ASCII"><u>ASCII</u></a></li>
+    <li><a href="#liens"><u>Liens</u></a></li>
+    <li><a href="#image"><u>Image</u></a></li>
+    <li><a href="#tableau"><u>Tableau</u></a></li>
+    </ul>
+</nav>
+<main >
+        <h2 id="citation">Une citation</h2>
+    <q>Pierre dans le pere noel est une ordure: "Je mdisais encore hier soir quil me manquait quelque 
+        chose pour descendre les poubelles</q>
+</main>
+
+<footer>
+    Copyleft Emmanuel Nauer
+</footer>
+</div>
+
+</body>
+</html>
